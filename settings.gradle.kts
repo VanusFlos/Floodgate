@@ -37,6 +37,11 @@ dependencyResolutionManagement {
             mavenContent { releasesOnly() }
         }
 
+//        maven("https://nexus.bjd-mc.com:8443/repository/maven-public/") {
+//            name = "bjdmc-repo"
+//            isAllowInsecureProtocol = true
+//        }
+
         mavenCentral()
 
         maven("https://jitpack.io") {
